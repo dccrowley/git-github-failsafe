@@ -1,0 +1,220 @@
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                ║
+║              GIT & GITHUB FAILSAFE SKILL - PUSH TO GITHUB                     ║
+║                     COPY & PASTE READY COMMANDS                                ║
+║                                                                                ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+
+QUICK SETUP (4 STEPS)
+═══════════════════════════════════════════════════════════════════════════════
+
+1. CREATE REPOSITORY ON GITHUB
+
+   Go to: https://github.com/new
+
+   Fill in:
+   - Repository name: git-github-failsafe
+   - Description: (optional) A comprehensive Claude Code skill for troubleshooting Git, GitHub, CSS, and development workflow issues
+   - Visibility: Select "PUBLIC"
+   - Leave all other options at default
+
+   Click: Create repository
+
+
+2. COPY THIS COMMAND & RUN IN TERMINAL
+
+   cd /Users/d.crowley/git-github-failsafe && git remote set-url origin git@github.com:dccrowley/git-github-failsafe.git && git push -u origin main
+
+
+3. WAIT FOR IT TO FINISH
+
+   You should see output like:
+   ✓ Creating git objects
+   ✓ Uploading files
+   ✓ Setting up branch
+
+
+4. VERIFY ON GITHUB
+
+   Go to: https://github.com/dccrowley/git-github-failsafe
+
+   You should see all your files!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+
+DETAILED STEP-BY-STEP
+═══════════════════════════════════════════════════════════════════════════════
+
+Step 1: Navigate to repository directory
+
+  cd /Users/d.crowley/git-github-failsafe
+
+
+Step 2: Verify git is ready
+
+  git status
+
+  You should see:
+  "On branch main
+   nothing to commit, working tree clean"
+
+
+Step 3: Set the remote URL
+
+  git remote set-url origin git@github.com:dccrowley/git-github-failsafe.git
+
+
+Step 4: Push to GitHub
+
+  git push -u origin main
+
+
+Step 5: Verify it worked
+
+  git remote -v
+
+  You should see:
+  "origin  git@github.com:dccrowley/git-github-failsafe.git (fetch)
+   origin  git@github.com:dccrowley/git-github-failsafe.git (push)"
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+
+ALTERNATIVE: GITHUB CLI (ONE COMMAND)
+═══════════════════════════════════════════════════════════════════════════════
+
+If you have GitHub CLI installed (gh):
+
+  cd /Users/d.crowley/git-github-failsafe
+  gh repo create git-github-failsafe --public --source=. --push
+
+
+If you don't have it, install first:
+
+  brew install gh
+  gh auth login
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+
+TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════════════
+
+Issue: "Repository not found"
+Solution:
+  ✓ Make sure you created the repo on GitHub first (https://github.com/new)
+  ✓ Make sure it's named: git-github-failsafe (exact spelling)
+  ✓ Make sure it's PUBLIC (not private)
+  ✓ Wait 30 seconds and try again
+
+
+Issue: "Permission denied (publickey)"
+Solution:
+  Option A: Start SSH agent
+    eval "$(ssh-agent -s)"
+    Then try pushing again
+
+  Option B: Use HTTPS instead
+    git remote set-url origin https://github.com/dccrowley/git-github-failsafe.git
+    git push -u origin main
+    (You'll be prompted for GitHub credentials)
+
+
+Issue: "fatal: 'origin' does not appear to be a 'git' repository"
+Solution:
+  Make sure you're in the right directory:
+    pwd
+
+  Should show: /Users/d.crowley/git-github-failsafe
+
+  If not, run:
+    cd /Users/d.crowley/git-github-failsafe
+
+  Then try pushing again
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+
+WHAT GETS PUSHED
+═══════════════════════════════════════════════════════════════════════════════
+
+All these files will be on GitHub:
+
+✓ .gitignore
+✓ PROJECT_README.md (main README for GitHub)
+✓ README.md
+✓ GITHUB_SETUP.md
+✓ PUSH_COMMANDS.txt (this file)
+✓ INDEX.md
+✓ FILE_MANIFEST.txt
+✓ INSTALLATION_SUMMARY.txt
+✓ plugin.json
+✓ skills/git-github-failsafe/SKILL.md
+✓ skills/git-github-failsafe/QUICK_REFERENCE.md
+✓ skills/git-github-failsafe/TROUBLESHOOTING_TREE.md
+
+Total: 12 files | ~44KB
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+
+AFTER SUCCESSFUL PUSH
+═══════════════════════════════════════════════════════════════════════════════
+
+Your repo will be at:
+
+  🎉 https://github.com/dccrowley/git-github-failsafe
+
+You can:
+
+  ✅ Share the link
+  ✅ Add to README: https://github.com/dccrowley/git-github-failsafe
+  ✅ Clone it: git clone git@github.com:dccrowley/git-github-failsafe.git
+  ✅ Use it as a reference
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+
+VERIFY GITHUB PUSH
+═══════════════════════════════════════════════════════════════════════════════
+
+Check that files are on GitHub:
+
+  1. Go to: https://github.com/dccrowley/git-github-failsafe
+  2. You should see:
+     ✓ PROJECT_README.md displayed as main documentation
+     ✓ All files listed in the repository
+     ✓ "main" branch with 2 commits
+     ✓ File count should be 12
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+
+READY TO PUSH?
+═══════════════════════════════════════════════════════════════════════════════
+
+Everything is prepared and committed locally.
+
+Just:
+  1. Create the GitHub repo (https://github.com/new)
+  2. Run: cd /Users/d.crowley/git-github-failsafe && \
+           git remote set-url origin git@github.com:dccrowley/git-github-failsafe.git && \
+           git push -u origin main
+  3. Wait for the push to complete
+  4. Check GitHub to confirm!
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+                        Let's push! 🚀
+
+═══════════════════════════════════════════════════════════════════════════════
