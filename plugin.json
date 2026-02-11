@@ -1,0 +1,14 @@
+{
+  "name": "git-github-failsafe",
+  "displayName": "Git & GitHub Failsafe",
+  "version": "1.0.0",
+  "author": "User",
+  "description": "Comprehensive Git and GitHub troubleshooting skill with solutions for CSS loading, file size issues, config problems, and common development errors.",
+  "icon": "🔧",
+  "skills": [
+    {
+      "name": "git-github-failsafe",
+      "description": "Use this skill for Git/GitHub issues, CSS not loading, large file pushes, missing configs, or when encountering git errors"
+    }
+  ]
+}

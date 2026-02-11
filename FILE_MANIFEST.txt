@@ -1,0 +1,283 @@
+GIT & GITHUB FAILSAFE SKILL - FILE MANIFEST
+═══════════════════════════════════════════════════════════════════════════════
+
+DIRECTORY STRUCTURE
+───────────────────────────────────────────────────────────────────────────────
+
+git-github-failsafe/
+├── plugin.json                          (Plugin manifest - 521B)
+├── README.md                            (Overview and usage - 4.8K)
+├── INDEX.md                             (Navigation guide - 6.0K)
+├── INSTALLATION_SUMMARY.txt             (This summary - 6.3K)
+├── FILE_MANIFEST.txt                    (This file)
+└── skills/
+    └── git-github-failsafe/
+        ├── SKILL.md                     (Main skill content - 11K)
+        ├── QUICK_REFERENCE.md           (Fast lookup - 2.0K)
+        └── TROUBLESHOOTING_TREE.md      (Decision trees - 6.9K)
+
+TOTAL SIZE: ~43KB of comprehensive documentation
+
+
+FILE DESCRIPTIONS
+───────────────────────────────────────────────────────────────────────────────
+
+📋 Core Files
+
+plugin.json
+  • Purpose: Claude Code plugin manifest
+  • Format: JSON
+  • Contents: Plugin metadata, skill registration, display name
+  • When to use: Not typically read by users; used by Claude Code system
+  • Size: 521B
+
+skills/git-github-failsafe/SKILL.md
+  • Purpose: Main skill definition with comprehensive solutions
+  • Format: Markdown (YAML frontmatter + content)
+  • Contents: 10 detailed problem categories with solutions
+  • When to use: When you want in-depth explanation of a problem
+  • Size: 11K
+  • Sections:
+    1. CSS Not Loading (404 Errors)
+    2. Large node_modules Blocking GitHub Push
+    3. Missing Configuration Files
+    4. Dev Server Cache Issues
+    5. Header/Layout Not Full Width
+    6. Git Branch Conflicts & Submodules
+    7. Port Already in Use
+    8. String Escaping and Template Errors
+    9. CSS Module Import Issues
+    10. Git History & Reset Recovery
+
+
+📖 Navigation & Reference Files
+
+README.md
+  • Purpose: Get started with the skill
+  • Format: Markdown
+  • Contents: Overview, trigger conditions, usage examples
+  • When to use: First time setup, understanding what's available
+  • Size: 4.8K
+  • Key sections:
+    - How to use the skill
+    - What's covered (10 solutions)
+    - Quick start examples
+    - File locations
+
+skills/git-github-failsafe/QUICK_REFERENCE.md
+  • Purpose: Fast command lookup
+  • Format: Markdown with code blocks
+  • Contents: Emergency commands, problem matrix, pre-push checklist
+  • When to use: You need a command RIGHT NOW
+  • Size: 2.0K (single page)
+  • Key sections:
+    - Emergency Commands (fastest solutions)
+    - Safe Push Workflow
+    - Problem Matrix (table format)
+    - Pre-Push Checklist
+
+skills/git-github-failsafe/TROUBLESHOOTING_TREE.md
+  • Purpose: Diagnose your problem systematically
+  • Format: Markdown with decision trees
+  • Contents: Flowcharts for each problem type, examples, safety guide
+  • When to use: You're not sure what your problem is
+  • Size: 6.9K
+  • Key sections:
+    - Frontend/CSS Issues (decision tree)
+    - GitHub Push Issues (decision tree)
+    - Configuration Issues (decision tree)
+    - Dev Server Issues (decision tree)
+    - Git History & Commits (decision tree)
+    - Quick Symptom Lookup (table)
+    - Prevention Checklist
+    - Real Scenarios (5 examples)
+    - Safety Level Guide
+
+INDEX.md
+  • Purpose: Navigate and find what you need
+  • Format: Markdown with tables and links
+  • Contents: File index, navigation by symptom, learning paths
+  • When to use: Finding the right file for your situation
+  • Size: 6.0K
+  • Key sections:
+    - What each file does
+    - Quick navigation by symptom
+    - Learning paths (quick/medium/detailed)
+    - Reading recommendations
+
+
+📝 Summary & Metadata
+
+INSTALLATION_SUMMARY.txt
+  • Purpose: Confirm installation and show what you got
+  • Format: Plain text with boxes
+  • Contents: Installation details, what's included, how to use
+  • When to use: Verify skill is installed correctly
+  • Size: 6.3K
+
+FILE_MANIFEST.txt
+  • Purpose: This file - show contents of the skill
+  • Format: Plain text
+  • Contents: File listing and descriptions
+  • When to use: Understanding the skill structure
+
+
+HOW TO USE EACH FILE
+───────────────────────────────────────────────────────────────────────────────
+
+Situation 1: I Have a Quick Question
+  1. Open: QUICK_REFERENCE.md
+  2. Find your issue in problem matrix
+  3. Run the command
+  4. Done!
+
+Situation 2: I'm Not Sure What My Problem Is
+  1. Open: TROUBLESHOOTING_TREE.md
+  2. Answer the decision tree questions
+  3. Follow to the suggested solution
+  4. Run the command
+
+Situation 3: I Want to Understand Why
+  1. Open: SKILL.md
+  2. Find the section for your problem (1-10)
+  3. Read root causes and explanations
+  4. Learn about prevention
+
+Situation 4: I'm New to This Skill
+  1. Read: README.md (quick overview)
+  2. Skim: INDEX.md (understand structure)
+  3. Bookmark: QUICK_REFERENCE.md
+  4. Reference: SKILL.md when needed
+
+Situation 5: I Want to Learn Best Practices
+  1. Open: TROUBLESHOOTING_TREE.md → Prevention Checklist
+  2. Open: SKILL.md → Prevention Tips
+  3. Implement the checklist before each commit
+
+Situation 6: Emergency! Need Help NOW
+  1. Open: QUICK_REFERENCE.md
+  2. Jump to: Emergency Commands
+  3. Run the appropriate command
+  4. Read the explanation later
+
+
+CONTENT ORGANIZATION
+───────────────────────────────────────────────────────────────────────────────
+
+SKILL.md is organized by problem category:
+
+✅ Problem 1: CSS Not Loading (404 Errors)
+   • Symptoms
+   • Solutions (step-by-step)
+   • Root causes
+   • Quick command
+
+✅ Problem 2: Large node_modules Blocking GitHub Push
+   • Symptoms
+   • Solutions (if already committed)
+   • Prevention (before first commit)
+   • Code examples
+
+... (and 8 more problems)
+
+Each problem includes:
+  • Clear symptom description
+  • Step-by-step solution
+  • Root cause explanation
+  • Real command examples
+  • Code snippets
+  • Prevention tips
+
+
+QUICK_REFERENCE.md is organized by use case:
+
+🔴 Emergency Commands     → When things break badly
+🟢 Safe Push Workflow     → How to push without problems
+🟡 Problem Matrix         → Table of issues → solutions
+📋 Pre-Push Checklist     → Before every push
+🎯 Most Common Fixes      → Quick fixes ranked by frequency
+
+
+TROUBLESHOOTING_TREE.md is organized by symptom:
+
+1. Frontend/CSS Issues       → Decision tree for CSS problems
+2. GitHub Push Issues        → Decision tree for push problems
+3. Configuration Issues      → Decision tree for missing files
+4. Dev Server Issues         → Decision tree for server problems
+5. Git History & Commits     → Decision tree for git problems
+6. Quick Symptom Lookup      → Table for fast symptom matching
+7. Prevention Checklist      → What to do before problems occur
+8. Examples: Real Scenarios  → 5 real-world examples
+9. Safety Level Guide        → What's safe to run
+
+
+SEARCH & REFERENCE GUIDE
+───────────────────────────────────────────────────────────────────────────────
+
+If you're looking for...              Open this file...
+
+CSS not loading                     → QUICK_REFERENCE.md or SKILL.md #1
+Cannot push to GitHub               → TROUBLESHOOTING_TREE.md or SKILL.md #2
+Node_modules too large              → SKILL.md #2
+Package.json missing                → SKILL.md #3
+Stale cache/content                 → SKILL.md #4
+Layout not full width               → SKILL.md #5
+Git branch problems                 → SKILL.md #6
+Port already in use                 → SKILL.md #7
+String escaping errors              → SKILL.md #8
+Module import failures              → SKILL.md #9
+Lost or deleted files               → SKILL.md #10
+Fast command to run                 → QUICK_REFERENCE.md
+How to diagnose a problem           → TROUBLESHOOTING_TREE.md
+Safe commands to use                → QUICK_REFERENCE.md or TROUBLESHOOTING_TREE.md
+Prevention tips                      → SKILL.md or TROUBLESHOOTING_TREE.md
+Emergency help                       → QUICK_REFERENCE.md
+Getting started with skill           → README.md
+Understanding the structure          → INDEX.md
+How to use each file                → This file (FILE_MANIFEST.txt)
+
+
+STATISTICS
+───────────────────────────────────────────────────────────────────────────────
+
+Total Files:              7 files
+Total Size:              ~43K
+Documentation Pages:      4 (+ this one)
+Problem Solutions:        10
+Command Examples:         40+
+Real-world Scenarios:     5
+Decision Trees:           5
+Tables/Matrices:          6
+Code Templates:           5
+Safety Levels:            3 (🟢 🟡 🔴)
+Quick Reference Items:    20+
+
+
+MOST IMPORTANT FILES TO BOOKMARK
+───────────────────────────────────────────────────────────────────────────────
+
+1. QUICK_REFERENCE.md
+   → Use this 95% of the time
+   → Single page, fast lookup
+   → Problem matrix table
+
+2. TROUBLESHOOTING_TREE.md
+   → Use this when diagnosing
+   → Decision trees for each problem type
+   → Real-world examples
+
+3. SKILL.md
+   → Use this for detailed explanation
+   → Understanding root causes
+   → Learning prevention
+
+
+═══════════════════════════════════════════════════════════════════════════════
+
+You now have a complete, comprehensive Git & GitHub failsafe skill with 43KB
+of documentation covering 10+ problem categories with solutions, prevention
+tips, decision trees, and real-world examples.
+
+For next steps, see README.md or INSTALLATION_SUMMARY.txt
+
+═══════════════════════════════════════════════════════════════════════════════
